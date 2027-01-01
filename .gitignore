@@ -1,0 +1,7 @@
+# Raw OULAD data is downloaded locally, not committed (size + licence hygiene)
+data/raw/
+*.zip
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
